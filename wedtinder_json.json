@@ -89,5 +89,33 @@
     "Mi piace": "Non lavorare, Gin & Tonic",
     "Odio": "I capelli nel cibo, il cibo nei capelli e Salvini.",
     "Foto": "img_tinder/roccia.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Antonio Carbone",
+    "Mi piace": "Bere in compagnia, mangiare in compagnia, il mio lavoro",
+    "Odio": "I tirchi, i prepotenti, l'inter",
+    "Foto": "img_tinder/tony.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Tonia Abbruzzese",
+    "Mi piace": "Gli aperitivi,il mare,gli aperitivi al mare.",
+    "Odio": "Le persone noiose,il caffè dolce, la lambada.",
+    "Foto": "img_tinder/tota.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Vittorio Rinaldi",
+    "Mi piace": "Lato A, Lato B, Lato C",
+    "Odio": "Non dormire, essere ripetitivo, quando finisce la birra",
+    "Foto": "img_tinder/vito.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Francesco Celano",
+    "Mi piace": "I frizzuli,le moto e la porcacchia.",
+    "Odio": "La confusione,lo shopping e la lurdizia.",
+    "Foto": "img_tinder/kek.jpg"
   }
 ]

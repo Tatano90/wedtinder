@@ -55,6 +55,13 @@
     "Odio": "L'adesivo della Apple sulle auto, Albano, Deloitte",
     "Foto": "img_tinder/alfre.jpg"
   },
+   {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Dilotta Leetta",
+    "Mi piace": "l'arancino, a carni di cavaddu, il calcio",
+    "Odio": "Palermo, la pallavolo, la cenere vulcanica",
+    "Foto": "img_tinder/diletta.jpg"
+  },
   {
     "Data": "20/09/2026 21.24.33",
     "Nome": "Giovanni Careccia",
@@ -62,7 +69,7 @@
     "Odio": "Le persone stupide, la Presidente Meloni, i gay",
     "Foto": "img_tinder/giovanni.jpg"
   },
-  {
+   {
     "Data": "20/09/2026 21.24.33",
     "Nome": "Selene Valendino",
     "Mi piace": "Birra, giochi di ruolo, tatuaggi",
@@ -75,6 +82,13 @@
     "Mi piace": "Famiglia, amicizie e sport",
     "Odio": "Inter, ipocrisia, superiorità",
     "Foto": "img_tinder/genna.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Ricky Scammy",
+    "Mi piace": "i bulli, romanzo criminale, Babi",
+    "Odio": "i capelli ricci, gli occhi chiari, le moto",
+    "Foto": "img_tinder/scama.jpg"
   },
   {
     "Data": "20/09/2026 21.24.33",
@@ -113,9 +127,37 @@
   },
   {
     "Data": "20/09/2026 21.24.33",
+    "Nome": "Kia Mhalifa",
+    "Mi piace": "fare film, la cultura araba, il burka",
+    "Odio": "essere al centro dell'attenzione, le gang bang, gli occhiali sporchi",
+    "Foto": "img_tinder/mia.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
     "Nome": "Francesco Celano",
     "Mi piace": "I frizzuli,le moto e la porcacchia.",
     "Odio": "La confusione,lo shopping e la lurdizia.",
     "Foto": "img_tinder/kek.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Megi Trashaj",
+    "Mi piace": "Scherzare, sistemare, riflettere",
+    "Odio": "Le persone altezzose, il disordine, la superficialità",
+    "Foto": "img_tinder/megi.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Roberto Senna",
+    "Mi piace": "Viaggiare, fare sport, musica",
+    "Odio": "Vegani, religiosi i religiosi vegani",
+    "Foto": "img_tinder/rob.jpg"
+  },
+  {
+    "Data": "20/09/2026 21.24.33",
+    "Nome": "Niccolò Stapane",
+    "Mi piace": "Caparezza, la pizza, i matrimoni al sud",
+    "Odio": "Farmi le foto, non essere milion/miliardario, i fuffaguru",
+    "Foto": "img_tinder/nick.jpg"
   }
 ]
